@@ -1,0 +1,32 @@
+schema_version = "1.4"
+
+[task]
+name = "harbor-rl-canary/reconcile-bug"
+version = "1.0.0"
+authors = []
+keywords = []
+
+[metadata]
+author_name = "Shruti Yadav"
+author_email = "shrutiyadav7861@gmail.com"
+difficulty = "medium"
+category = "programming"
+tags = [ "python", "csv", "debugging", "rl-eval",]
+
+[verifier]
+timeout_sec = 120.0
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240
+gpus = 0
+mcp_servers = []
+
+[verifier.env]
+
+[solution.env]
